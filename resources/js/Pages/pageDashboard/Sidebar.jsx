@@ -323,7 +323,7 @@ export default function Sidebar({ sidebarOpen, activePage, id }) {
                 }`}
             >
                 <p className="text-xs font-bold text-gray-800 whitespace-nowrap">
-                    Balai Besar Pelatihan Kesehatan Ciloto
+                    Sahrul Maulidi
                 </p>
                 <p className="text-[10px] text-gray-400 mt-1 whitespace-nowrap">
                     &copy; {new Date().getFullYear()} All rights reserved.
